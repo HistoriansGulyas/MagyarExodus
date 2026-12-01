@@ -1,0 +1,182 @@
+{
+    "storymap": {
+        "calculate_zoom": true,
+        "slides": [
+            {
+                "type": "overview",
+                "text": {
+                    "headline": "The Journeys of the Csillag & Klopfer Families",
+                    "text": "<p>This StoryMap traces the migration and resettlement of two linked Hungarian families: the <b>Csillags</b> and the <b>Klopfers</b>.</p><p>We examine each family's path separately from registration at Wallensteinplatz in Vienna, Austria, through their reception at Camp Joyce Kilmer in New Jersey, to their final resettlement in Indianapolis, Indiana.</p>"
+                },
+                "media": {
+                    "url": "https://raw.githubusercontent.com/HistoriansGulyas/MagyarExodus/main/images/Operation%20Safe%20Haven.png",
+                    "caption": "Archival reconstruction mapping family relationships and historical documentation."
+                }
+            },
+            {
+                "location": {
+                    "lat": 47.6128,
+                    "lon": 17.2498,
+                    "zoom": 12,
+                    "line": true
+                },
+                "text": {
+                    "headline": "Csillag Family: Origins in Csorna, Hungary",
+                    "text": "<p>The Csillag family's roots trace back to the town of <b>Csorna</b> in Sopron County, Hungary. Fleeing the aftermath of the 1956 Hungarian Revolution, they set off on a path that would eventually bring them to the United States.</p>"
+                },
+                "media": {
+                    "url": "https://raw.githubusercontent.com/HistoriansGulyas/MagyarExodus/main/images/Subregion_Csorna.png",
+                    "caption": "Csorna, Sopron County, Hungary, from where the Csillag family migration began."
+                }
+            },
+            {
+                "location": {
+                    "lat": 48.2312,
+                    "lon": 16.3683,
+                    "zoom": 14,
+                    "line": true
+                },
+                "text": {
+                    "headline": "Csillag Family: Registration at Wallensteinplatz, Vienna",
+                    "text": "<p><b>Family Members:</b> Paul Csillag, Rose Csillag, Irene Csillag Engel, Pauline January, Joe Star</p><p>Paul Csillag and his family registered with the American Joint Distribution Committee (AJDC) in Vienna under card ID <b>00002-00255</b> while staying temporarily at the Hotel Wallenstein, located at Wallensteinplatz. The card lists his wife Rosalie and children Aranka, Piroska, and Josef.</p>"
+                },
+                "media": {
+                    "url": "https://raw.githubusercontent.com/HistoriansGulyas/MagyarExodus/main/images/00002_00255.png",
+                    "caption": "Original AJDC Vienna Registration Card for Csillag Family (00002-00255)."
+                }
+            },
+            {
+                "location": {
+                    "lat": 40.5147,
+                    "lon": -74.4503,
+                    "zoom": 11,
+                    "line": true
+                },
+                "text": {
+                    "headline": "Csillag Family: Kilmer Reception Center, New Jersey",
+                    "text": "<p><b>December 1956:</b> After departing Europe, the Csillag family arrived in the United States and was processed through the Kilmer Reception Center at Camp Joyce Kilmer in New Jersey, the primary processing hub for Hungarian refugees fleeing the 1956 Revolution.</p>"
+                },
+                "media": {
+                    "url": "https://raw.githubusercontent.com/HistoriansGulyas/MagyarExodus/main/images/Csillag-KRC.png",
+                    "caption": "Arrival of the Csillag family and other Hungarian refugees at Camp Joyce Kilmer, New Jersey.",
+                    "credit": "Carl Mydans, LIFE Photo Collection/Google Arts & Culture"
+                }
+            },
+            {
+                "location": {
+                    "lat": 40.7489,
+                    "lon": -73.968,
+                    "zoom": 12,
+                    "line": true
+                },
+                "text": {
+                    "headline": "Csillag Family: Visit to New York City & UN Headquarters",
+                    "text": "<p>Following their processing at Camp Kilmer, members of the Csillag family made a brief visit to New York City, including the United Nations Headquarters, symbolizing their transition to international visibility as resettlement subjects.</p>"
+                },
+                "media": {
+                    "url": "https://raw.githubusercontent.com/HistoriansGulyas/MagyarExodus/main/images/Csillag-UN.png",
+                    "caption": "Csillag family visiting the UN Headquarters.",
+                    "credit": "Carl Mydans, LIFE Photo Collection/Google Arts & Culture"
+                }
+            },
+            {
+                "location": {
+                    "lat": 39.7684,
+                    "lon": -86.1581,
+                    "zoom": 12,
+                    "line": true
+                },
+                "text": {
+                    "headline": "Csillag Family: Settlement in Indianapolis",
+                    "text": "<p>The family was in Indianapolis by the 7 January 1957 LIFE issue. Paul’s obituary dates arrival to 1956. Exact departure from Vienna unknown.</p><p>Their successful integration in Indiana is documented in obituaries and Carl J. Bon Tempo's historical text: <i>Americans at the Gate</i>.</p>"
+                },
+                "media": {
+                    "url": "https://raw.githubusercontent.com/HistoriansGulyas/MagyarExodus/main/images/Csillag-IN.png",
+                    "caption": "The Csillag family at dinner in their new home.",
+                    "credit": "Carl Mydans, LIFE Photo Collection/Google Arts & Culture"
+                }
+            },
+            {
+                "location": {
+                    "lat": 47.1625,
+                    "lon": 19.5033,
+                    "zoom": 7,
+                    "line": true
+                },
+                "text": {
+                    "headline": "Klopfer Family: Origins in Hungary",
+                    "text": "<p>The Klopfer family's historic journey began in <b>Hungary</b>, where they resided before the escalating events of the 1956 revolution forced them to flee across the Austrian border.</p>"
+                },
+                "media": {
+                    "url": "https://raw.githubusercontent.com/HistoriansGulyas/MagyarExodus/main/images/Flag_of_Hungary_1956_revolution.svg",
+                    "caption": ""
+                }
+            },
+            {
+                "location": {
+                    "lat": 48.2312,
+                    "lon": 16.3683,
+                    "zoom": 14,
+                    "line": true
+                },
+                "text": {
+                    "headline": "Klopfer Family: Registration at Wallensteinplatz, Vienna",
+                    "text": "<p><b>Family Members:</b> Michael Klopfer, Margaret (Manci) Klopfer, Unverified, Tibor Klopfer</p><p>Mihaly Klopfer, his wife Margit (sister to Paul Csillag, establishing the crucial link between the two families), and children Deutsch Jeno and Tibor registered with the JDC in Vienna under card ID <b>00006-00236</b>, also staying temporarily around Wallensteinplatz.</p>"
+                },
+                "media": {
+                    "url": "https://raw.githubusercontent.com/HistoriansGulyas/MagyarExodus/main/images/00006_00236.png",
+                    "caption": "Original AJDC Vienna Registration Card for Klopfer Family (00006-00236)."
+                }
+            },
+            {
+                "location": {
+                    "lat": 40.5147,
+                    "lon": -74.4503,
+                    "zoom": 11,
+                    "line": true
+                },
+                "text": {
+                    "headline": "Klopfer Family: Kilmer Reception Center, New Jersey",
+                    "text": "<p><b>December 1956:</b> Mirroring the Csillag family's arrival, the Klopfers were brought to the Kilmer Reception Center in New Jersey immediately upon their arrival in the US. The card records their subsequent departure from the camp system on 4 December 1956.</p>"
+                },
+                "media": {
+                    "url": "https://raw.githubusercontent.com/HistoriansGulyas/MagyarExodus/main/images/KRC.png",
+                    "caption": "Camp Kilmer served as the gateway for over 30,000 Hungarian refugees."
+                }
+            },
+            {
+                "location": {
+                    "lat": 39.791,
+                    "lon": -86.148,
+                    "zoom": 12,
+                    "line": true
+                },
+                "text": {
+                    "headline": "Klopfer Family: Settlement in Indianapolis",
+                    "text": "<p>The family settled in Indianapolis. The card records a departure on 4 December 1956.</p><p>Their lives in Indiana and historical accounts are confirmed by local newspaper reports, including interviews with Tibor Klopfer in the <i>Indianapolis Recorder</i>.</p>"
+                },
+                "media": {
+                    "url": "https://raw.githubusercontent.com/HistoriansGulyas/MagyarExodus/main/images/INMap-doton-Indianapolis.png",
+                    "caption": ""
+                }
+            },
+            {
+                "type": "overview",
+                "location": {
+                    "lat": 39.791,
+                    "lon": -86.148,
+                    "zoom": 12,
+                    "line": true
+                },
+                "text": {
+                    "headline": "Sources",
+                    "text": "<p>The migrations, links, and resettlement chronologies of the Csillag and Klopfer families are corroborated by administrative files, press publications, and monographs.</p><h3>Corroborating Evidence & Sources:</h3><ul><li><b>1957-01-07 - LIFE, pp. 20–27 (They Pour In … and Family Shows Refugees Can Fit In):</b> Carl Mydans photographed the family in the US. Their presence in Indianapolis predates publication. Bibliography and subject cross-checked; page viewer not retrieved.</li><li><b>2011-12-21 - The Jewish Post & Opinion, Indiana edition (Obituaries: Paul Csillag):</b> Wife Rose; sister Margaret Klopfer; daughters Pauline January and Irene Engel; son Joe Star. Arrival in Indianapolis given as 1956. Birth date May 23, 1921 conflicts with August 23 on card.</li><li><b>2020-07-22 - The Jewish Post & Opinion, pp. IN 9–10 (Matthew J. Silver, The Nightmare Never Ends: One Family’s Journey through WWII):</b> Tibor identifies his parents as Mihály/Michael and Margit/Manci; Paul Csillag was his maternal uncle. Prewar family photograph with names.</li><li><b>2024-05-09 - Indianapolis Recorder (Jade Jackson, “Yom HaShoah:” Holocaust Remembrance Day):</b> Interview with Tibor; 1937 photograph identifies his mother Margit. Another photograph shows his maternal grandmother Aranka and aunt Piroska, distinct from Paul’s daughters.</li><li><b>2024-05 - ARN Funeral and Cremation Services (Irene Csillag Engel obituary):</b> Confirms emigration in 1956 and the American names of the three siblings. Irene died May 19 at age 77.</li><li><b>2021-10-23 - Kisalföld (Cs. Kovács Attila, Csornai menekült családdal példálózott a LIFE magazin 1957-ben):</b> Identifies Aranka and her family in the LIFE story. Recounts her testimony that her father owned a bakery in Csorna.</li><li><b>2008 - Carl J. Bon Tempo, Americans at the Gate (Chapter 3, fig. 3.2 and notes 34–35):</b> Identifies the LIFE feature and provides a related archival lead: Objectives for Life Magazine Story on Hungary, January 4, 1957, President’s Committee for Hungarian Refugee Relief records, box 43, Eisenhower Presidential Library.</li></ul>"
+                },
+                "media": {
+                    "url": "https://raw.githubusercontent.com/HistoriansGulyas/MagyarExodus/main/images/LIFE%20Cover-Jan%201957.png",
+                    "caption": "Archival publications, obituaries, and public records corroborating their resettlement."
+                }
+            }
+        ]
+    }
+}
