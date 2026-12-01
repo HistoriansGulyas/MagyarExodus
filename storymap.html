@@ -30,7 +30,7 @@
 
     <script>
         // Load our local storymap.json file
-        fetch('storymap.json')
+        fetch('https://raw.githubusercontent.com/HistoriansGulyas/MagyarExodus/refs/heads/main/data/storymap.json')
             .then(response => response.json())
             .then(data => {
                 // Create the StoryMap instance using the loaded JSON configuration
