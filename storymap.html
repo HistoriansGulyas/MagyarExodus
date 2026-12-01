@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Csillag & Klopfer StoryMap</title>
+    <meta charset="utf-8">
+    <meta name="description" content="StoryMapJS showing Csillag and Klopfer families resettlement.">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-touch-fullscreen" content="yes">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <!-- StoryMapJS CSS -->
+    <link rel="stylesheet" href="https://cdn.knightlab.com/libs/storymapjs/latest/css/storymap.css">
+    <style>
+        html, body {
+            width: 100%;
+            height: 100%;
+            padding: 0;
+            margin: 0;
+        }
+        #storymap-embed {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div id="storymap-embed"></div>
+
+    <!-- StoryMapJS Javascript Library -->
+    <script type="text/javascript" src="https://cdn.knightlab.com/libs/storymapjs/latest/js/storymap-min.js"></script>
+
+    <script>
+        // Load our local storymap.json file
+        fetch('storymap.json')
+            .then(response => response.json())
+            .then(data => {
+                // Create the StoryMap instance using the loaded JSON configuration
+                var storymap = new VCO.StoryMap('storymap-embed', data);
+                window.onresize = function(event) {
+                    storymap.updateDisplay();
+                };
+            })
+            .catch(error => {
+                console.error('Error loading storymap.json:', error);
+                document.getElementById('storymap-embed').innerHTML = '<p style="padding:20px;">Error loading storymap.json. Please make sure the JSON file is placed in the same directory as this HTML file and that you are running a local web server (StoryMapJS cannot fetch local JSON directly over file:// due to browser CORS policies).</p>';
+            });
+    </script>
+</body>
+</html>
